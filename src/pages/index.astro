@@ -4,34 +4,34 @@ import Logo from '../components/logo/logo.astro';
 ---
 
 <html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-		<style>
-			@font-face {
-				font-family: 'Ninepin';
-				src: url('/fonts/ninepin.ttf') format('truetype');
-			}
-			html, body {
-				margin: 0;
-				height: 100%;
-			}
-			body {
-				font-family: 'Ninepin', sans-serif;
-				display: flex;
-				flex-direction: column;
-				justify-content: center;
-				align-items: center;
-			}
-		</style>
-	</head>
-	<body>
-		<Wording />
-		<p>(scroll)</p>
-		<Logo />
-	</body>
+    <head>
+        <meta charset="utf-8" />
+        <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+        <link rel="icon" href="/favicon.ico" />
+        <meta name="viewport" content="width=device-width" />
+        <meta name="generator" content={Astro.generator} />
+        <title>Astro</title>
+        <style>
+            @font-face {
+                font-family: 'Ninepin-Bold';
+                src: url('/fonts/ninepin-bold.ttf') format('truetype');
+            }
+            html, body {
+                margin: 0;
+                height: 100%;
+            }
+            body {
+                font-family: 'Ninepin-Bold', sans-serif;
+                display: flex;
+                flex-direction: column;
+                justify-content: center;
+                align-items: center;
+            }
+        </style>
+    </head>
+    <body>
+        <Wording />
+        <p>(scroll)</p>
+        <Logo />
+    </body>
 </html>
