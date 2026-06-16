@@ -1,0 +1,36 @@
+---
+// Logo.astro
+---
+
+<div class="logo-container">
+  <span id="scroll-logo" class="filled-text">heymao</span> <span>mao</span>
+</div>
+
+<style>
+  .logo-container {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;
+    height: 100px;
+    display: flex;
+    align-items: center;
+    z-index: 10;
+  }
+
+  .filled-text {
+    font-size: 80px;
+    line-height: 1;
+    
+    background: linear-gradient(to top, white 50%, black 50%);
+    background-size: 100% 200%;
+    background-position: 0% 100%; /* initially white */
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    transition: background-position 0.1s ease-out; 
+  }
+</style>
+
+<script>
+  // Explicación del JS/TS abajo
+  import './logo-scroll.ts';
+</script>

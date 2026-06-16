@@ -1,5 +1,6 @@
 ---
-import Wording from '../components/Wording.tsx';
+import Wording from '../components/wording/wording.astro';
+import Logo from '../components/logo/logo.astro';
 ---
 
 <html lang="en">
@@ -29,7 +30,8 @@ import Wording from '../components/Wording.tsx';
 		</style>
 	</head>
 	<body>
-		<Wording client:load />
+		<Wording />
 		<p>(scroll)</p>
+		<Logo />
 	</body>
 </html>
