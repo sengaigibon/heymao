@@ -1,0 +1,36 @@
+---
+import Navbar from '../components/Navbar.astro';
+---
+
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width" />
+    <title>heymao</title>
+    <style>
+      @font-face {
+        font-family: 'Ninepin-Bold';
+        src: url('/fonts/ninepin-bold.ttf') format('truetype');
+      }
+      *, *::before, *::after {
+        box-sizing: border-box;
+      }
+      html, body {
+        margin: 0;
+        padding: 0;
+        font-family: 'Ninepin-Bold', sans-serif;
+      }
+      main {
+        padding: 60px 32px;
+      }
+    </style>
+  </head>
+  <body>
+    <Navbar />
+    <main>
+      <h1>it works!</h1>
+    </main>
+  </body>
+</html>

@@ -8,6 +8,7 @@
     <img src="/logo/heymao.svg" alt="black-cat" />
     <span class="sparks" aria-hidden="true"></span>
   </span>
+  <a id="enter-link" class="enter-link" href="/main">click aquí</a>
 </div>
 
 <style>
@@ -97,6 +98,22 @@
     0%   { opacity: 0; translate: -50% 0; }
     30%  { opacity: 1; }
     100% { opacity: 0; translate: -50% -8px; }
+  }
+
+  .enter-link {
+    font-family: 'Ninepin-Bold', sans-serif;
+    font-size: 22px;
+    color: black;
+    text-decoration: underline;
+    opacity: 0;
+    translate: 0 6px;
+    transition: none;
+  }
+
+  .enter-link.visible {
+    opacity: 1;
+    translate: 0 0;
+    transition: opacity 0.5s ease-out 0.4s, translate 0.5s ease-out 0.4s;
   }
 </style>
 

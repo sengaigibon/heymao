@@ -3,6 +3,7 @@ const speed: number = .3;
 
 const logo = document.getElementById('scroll-logo');
 const catLogo = document.getElementById('heymao-logo');
+const enterLink = document.getElementById('enter-link');
 let catRevealed = false;
 
 function handleScroll(event: WheelEvent) {
@@ -13,9 +14,11 @@ function handleScroll(event: WheelEvent) {
   if (progress >= 100 && !catRevealed) {
     catRevealed = true;
     catLogo?.classList.add('visible');
+    enterLink?.classList.add('visible');
   } else if (progress < 100 && catRevealed) {
     catRevealed = false;
     catLogo?.classList.remove('visible');
+    enterLink?.classList.remove('visible');
   }
 }
 
